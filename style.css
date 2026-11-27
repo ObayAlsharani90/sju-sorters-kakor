@@ -1,0 +1,249 @@
+/* ==========================================================================
+   = WD103I HT26: SJU SORTERS KAKOR                                         =
+   = Obay Omar Alsharani                                                    =
+   ========================================================================== */
+
+/* 1. SIDANS ALLMÄNNA INSTÄLLNINGAR (body) */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.65;
+    color: #3e2723;
+    background-color: #fdf8f2;
+    background-repeat: repeat;
+    background-attachment: fixed;
+    max-width: 880px;
+    margin: 0 auto;
+    padding: 25px 20px;
+}
+
+/* 2. HEADER & INTRODUKTION */
+header {
+    background-color: #ffffff;
+    border-top: 8px solid #8d6e63;
+    border-radius: 14px;
+    padding: 35px 40px;
+    margin-bottom: 30px;
+    box-shadow: 0 6px 11px rgba(62, 39, 35, 0.08);
+    text-align: center;
+}
+
+header figure {
+    margin: 20px auto;
+}
+
+header img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    border: 4px solid #efebe9;
+}
+
+header p {
+    text-align: left;
+    max-width: 72ch;
+    margin: 15px auto;
+    font-weight: normal;
+}
+
+/* 3. RUBRIKER (h1, h2, h3) */
+h1 {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 2.6rem;
+    color: #4e342e;
+    margin-top: 0;
+    margin-bottom: 15px;
+    letter-spacing: 0.5px;
+}
+
+h2 {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 1.85rem;
+    color: #5d4037;
+    border-bottom: 2px solid #d7ccc8;
+    padding-bottom: 8px;
+    margin-top: 0;
+    margin-bottom: 18px;
+}
+
+h3 {
+    font-size: 1.2rem;
+    color: #8d6e63;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-top: 22px;
+    margin-bottom: 10px;
+}
+
+h2 br, h3 br {
+    display: none;
+}
+
+/* 4. MENY / NAVIGATION (Bildkort med titel under) 4+3 */
+nav {
+    background-color: #ffffff;
+    background-image: url("Bilder/bakgrund-innehalls.jpg");            /* bilden är optimerad <100kb */
+    padding: 22px 20px;
+    border-radius: 12px;
+    margin-bottom: 35px;
+    box-shadow: 0 6px 10px rgba(62, 39, 35, 0.06);
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
+}
+
+nav a:link,
+nav a:visited {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 165px;
+    text-decoration: none;
+    background-color: #6d4c41;
+    color: #ffffff;
+    font-weight: bold;
+    font-size: 0.95rem;
+    padding: 10px;
+    border-radius: 14px;
+    box-sizing: border-box;
+    transition: background-color 0.25s ease, transform 0.15s ease;
+}
+
+nav a img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 8px;
+}
+
+nav a:hover,
+nav a:focus {
+    background-color: #b71c1c;
+    transform: translateY(-3px);
+}
+
+nav a:active {
+    background-color: #7f0000;
+    transform: translateY(0);
+}
+
+/* 5. RECEPTKORT (article) */
+article {
+    background-color: #ffffff;
+    padding: 30px 35px;
+    margin-bottom: 32px;
+    border-radius: 14px;
+    border-left: 6px solid #a1887f;
+    box-shadow: 0 4px 14px rgba(37, 62, 35, 0.06);
+    overflow: hidden;
+}
+
+/* 6. BILDER & BILDTEXTER */
+figure {
+    margin: 0;
+}
+
+article figure {
+    float: right;
+    width: 240px;
+    margin: 0 0 18px 25px;
+    background-color: #fdf8f2;
+    padding: 10px;
+    border: 1px solid #d7ccc8;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.05);
+}
+
+article img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+figcaption {
+    font-size: 0.88rem;
+    font-style: italic;
+    color: #6d4c41;
+    margin-top: 8px;
+}
+
+/* 7. LISTOR */
+article ul,
+article ol {
+    padding-left: 24px;
+    margin-bottom: 18px;
+}
+
+article li {
+    margin-bottom: 8px;
+}
+
+/* 8. SIDFOT (footer) */
+footer {
+    background-color: #ffffff;
+    border-top: 5px solid #d7ccc8;           /* lite mjukare färg  som antyder sidans slut */
+    border-radius: 12px;
+    padding: 25px;
+    margin-top: 40px;
+    text-align: center;
+    font-size: 0.95rem;
+    color: #6d4c41;
+    box-shadow: 0 4px 12px rgba(62, 39, 35, 0.05);
+}
+
+footer ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 10px 0 0 0;
+}
+
+footer li {
+    display: inline-block;
+    margin: 0 12px;
+}
+
+footer a:link {
+    color: #8d6e63;
+    font-weight: bold;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+footer a:visited {
+    color: #5d4037;
+}
+
+footer a:hover,
+footer a:focus {
+    color: #b71c1c;
+    background-color: #ffebee;
+    padding: 2px 6px;
+    border-radius: 4px;
+}
+
+footer a:active {
+    color: #ffffff;
+    background-color: #b71c1c;
+}
+
+/* 9. RESPONSIV ANPASSNING */
+@media (max-width: 650px) {
+    article figure {
+        float: none;
+        margin: 0 auto 20px auto;
+    }
+
+    header,
+    article {
+        padding: 20px;
+    }
+}

@@ -1,7 +1,10 @@
-/* ==========================================================================
-   = WD103I HT26: SJU SORTERS KAKOR                                         =
-   = Obay Omar Alsharani                                                    =
-   ========================================================================== */
+/* ==============================================================================================
+   = WD103I HT26: SJU SORTERS KAKOR                                                             =
+   = Obay Omar Alsharani                                                                        =
+   ============================================================================================== */
+
+
+
 
 /* 1. SIDANS ALLMÄNNA INSTÄLLNINGAR (body) */
 body {
@@ -78,7 +81,7 @@ h2 br, h3 br {
     display: none;
 }
 
-/* 4. MENY / NAVIGATION (Bildkort med titel under) 4+3 */
+/* 4. MENY / NAVIGATION (Bildkort med titel under) */
 nav {
     background-color: #ffffff;
     background-image: url("Bilder/bakgrund-innehalls.jpg");            /* bilden är optimerad <100kb */
@@ -103,7 +106,7 @@ nav a:visited {
     display: flex;
     flex-direction: column;
     align-items: center;
-    width: 165px;
+    width: 165px;                           /* tvingade fram en 4+3-struktur med max-width 880px i body + gap och padding */
     text-decoration: none;
     background-color: #6d4c41;
     color: #ffffff;
@@ -112,7 +115,7 @@ nav a:visited {
     padding: 10px;
     border-radius: 14px;
     box-sizing: border-box;
-    transition: background-color 0.25s ease, transform 0.15s ease;
+    transition: background-color 0.25s ease, transform 0.15s ease;       /* tid för element transition i navigerings meny */
 }
 
 nav a img {
@@ -124,7 +127,7 @@ nav a img {
 }
 
 nav a:hover,
-nav a:focus {
+nav a:focus {                                                                 /* färg och avstånd till transition S*/
     background-color: #b71c1c;
     transform: translateY(-3px);
 }
@@ -223,7 +226,7 @@ footer a:visited {
 }
 
 footer a:hover,
-footer a:focus {
+footer a:focus {                               /* röd highlight */
     color: #b71c1c;
     background-color: #ffebee;
     padding: 2px 6px;
@@ -233,17 +236,4 @@ footer a:focus {
 footer a:active {
     color: #ffffff;
     background-color: #b71c1c;
-}
-
-/* 9. RESPONSIV ANPASSNING */
-@media (max-width: 650px) {
-    article figure {
-        float: none;
-        margin: 0 auto 20px auto;
-    }
-
-    header,
-    article {
-        padding: 20px;
-    }
 }

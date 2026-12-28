@@ -1,25 +1,30 @@
 <!DOCTYPE html>
 <html lang="sv">
     <head>
-        <meta charset="utf-8">
+        <meta charset="utf-8"> <!-- Teckenkodning UTF-8 gör att svenska tecken och emojis visas korrekt -->
         <title> 🍪 Sju Sorters Kakor </title>
         <!-- använde https://codepoints.net/ för att söka efter utf-8 symboler-->
-        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="style.css">        <!-- Kopplar ihop HTML dokumentet med den externa stilmallen style.css -->
     </head>
     <body>
+            <!-- SIDHUVUD (header): Innehåller sidans huvudrubrik, en inledande bild och en kort introduktion
+             till traditionen sju sorters kakor -->
+
+
         <header>
             <h1>Sju Sorters Kakor 🍪</h1>
             <!-- använde https://htmlcolorcodes.com/color-picker/ för att hitta rätt färger-->
             <!-- alla bilder finns i /Bilder mapp i zip filen-->
 
             <figure>
-                <img src="Bilder/header-img.jpg" alt="header image">
+                <img src="Bilder/header-img.jpg" alt="Ett dukat kakfat med sju olika sorters klassiska svenska småkakor från ICA Provkök">
                 <figcaption>
                     ICA PROVKÖK Sju Sorters Kakor
                 </figcaption>
             </figure>
-            
 
+            <!-- Introduktionstext som förklarar bakgrunden till sju sorters kakor -->
+            
             <p><b>Att bjuda på sju sorters kakor är en klassisk svensk fikatradition och syftar på det minsta antalet kaksorter som etiketten tidigare föreskrev att kakfatet ska innehålla.
                 <br>Tanken är att erbjuda ett varierat urval av småkakor så att det finns något för olika smaker: spröda, mjuka, chokladiga, kryddiga och fruktiga kakor. Utöver småkakorna serveras även vetebröd och och tårta.
                 <br>Traditionen förknippas ofta med kafferep och högtider men passar lika bra till vardagsfika eller kalas och har funnits sedan 1800-talet.</b></p>
@@ -28,47 +33,50 @@
     
    
         <h2><br>Innehåll</h2> <!-- innehåll navigering-->
+
+            <!-- NAVIGERINGSMENY (nav): Låter användaren hoppa direkt till önskat recept via ankarlänkar (#id)
+             Hela kortet (bild + text) är klickbart för att göra det enklare för personer med låg teknikvana -->
 <nav>
     <ul>
         <li>
             <a href="#Drömmar">
-                <img src="Bilder/drommar.jpg" alt="Drömmar">
+                <img src="Bilder/drommar.jpg" alt="Ljusa, runda och spröda vaniljdrömmar">
                 <span>Drömmar</span>
             </a>
         </li>
         <li>
             <a href="#Finska-Pinnar">
-                <img src="Bilder/finskapinnar.jpg" alt="Finska-Pinnar">
+                <img src="Bilder/finskapinnar.jpg" alt="Avlånga mördegskakor toppade med hackad mandel och pärlsocker">
                 <span>Finska-Pinnar</span>
             </a>
         </li>
         <li>
             <a href="#Hallongrottor">
-                <img src="Bilder/hallongrottor.jpg" alt="Hallongrottor">
+                <img src="Bilder/hallongrottor.jpg" alt="Runda mördegskakor i pappersformar fyllda med röd hallonsylt">
                 <span>Hallongrottor</span>
             </a>
         </li>
         <li>
             <a href="#Kolasnittar">
-                <img src="Bilder/kolasnittar.jpg" alt="Kolasnittar">
+                <img src="Bilder/kolasnittar.jpg" alt="Gyllenbruna, snedskurna kolasnittar">
                 <span>Kolasnittar</span>
             </a>
         </li>
         <li>
             <a href="#Schakrutor">
-                <img src="Bilder/schackrutor.jpg" alt="Schackrutor">
+                <img src="Bilder/schackrutor.jpg" alt="Fyrkantiga småkakor med schackrutigt mönster i ljus och mörk deg">
                 <span>Schackrutor</span>
             </a>
         </li>
         <li>
             <a href="#Brysselkex">
-                <img src="Bilder/brysselkex.jpg" alt="Brysselkex">
+                <img src="Bilder/brysselkex.jpg" alt="Runda mördegskakor med rosa sockerkant">
                 <span>Brysselkex</span>
             </a>
         </li>
         <li>
             <a href="#Chokladsnittar">
-                <img src="Bilder/chokladsnittar.jpg" alt="Chokladsnittar">
+                <img src="Bilder/chokladsnittar.jpg" alt="Mörka, snedskurna chokladsnittar">
                 <span>Chokladsnittar</span>
             </a>
         </li>
@@ -76,10 +84,29 @@
 </nav>
      <main>
         <!--alla kakorsbilder är .jpg och 240*240 px. Bilderna var hämtad från ica.se-->
+
+        <!-------------------------------------------------------------------------------------------------------------------------------
+
+        Varje kakas sektion innehåller:
+
+        1- Kakans nav id                      <i article>
+        2- Kakans rubrik                      <h2>
+        3- Kakans bild
+        4- Beskrivningstext                   <p>
+        5- Ingrediensers rubrik               <h3>
+        6- Ingrediernsers lista               <ul>
+        7- "Gör så här" rubrik                <h3>
+        8- "Gör så här" lista                 <ol>
+
+        obs! Finska-Pinnar och Brysselkex har en garnering del <h3>
+
+        -------------------------------------------------------------------------------------------------------------------------------->
+
+
         <article id="Drömmar">
             <h2><br>Drömmar</h2>
             <figure>
-                <img src="Bilder/drommar.jpg" alt="img1">
+                <img src="Bilder/drommar.jpg" alt="Ljusa, runda och spröda vaniljdrömmar">
                 <figcaption>
                     Drömmar
                 </figcaption>
@@ -110,7 +137,7 @@
         <article id="Finska-Pinnar">
             <h2><br>Finska-Pinnar</h2>
             <figure>
-                <img src="Bilder/finskapinnar.jpg" alt="img2">
+                <img src="Bilder/finskapinnar.jpg" alt="Avlånga mördegskakor toppade med hackad mandel och pärlsocker">
                 <figcaption>
                     Finskapinnar
                 </figcaption>
@@ -144,7 +171,7 @@
         <article id="Hallongrottor">
             <h2><br>Hallongrottor</h2>
             <figure>
-                <img src="Bilder/hallongrottor.jpg" alt="img3">
+                <img src="Bilder/hallongrottor.jpg" alt="Runda mördegskakor i pappersformar fyllda med röd hallonsylt">
                 <figcaption>
                     Hallongrottor
                 </figcaption>
@@ -176,7 +203,7 @@
         <article id="Kolasnittar">
             <h2><br>Kolasnittar</h2>
             <figure>
-                <img src="Bilder/kolasnittar.jpg" alt="img4">
+                <img src="Bilder/kolasnittar.jpg" alt="Gyllenbruna, snedskurna kolasnittar">
                 <figcaption>
                     Kolasnittar
                 </figcaption>
@@ -209,7 +236,7 @@
         <article id="Schakrutor">
             <h2><br>Schackrutor</h2>
             <figure>
-                <img src="Bilder/schackrutor.jpg" alt="img5">
+                <img src="Bilder/schackrutor.jpg" alt="Fyrkantiga småkakor med schackrutigt mönster i ljus och mörk deg">
                 <figcaption>
                     Schackrutor
                 </figcaption>
@@ -247,7 +274,7 @@
            <!--hämtad från https://www.ica.se/recept/brysselkex-433625/ och bearbetad med AI-Gemini-->
             <h2><br>Brysselkex</h2>
             <figure>
-                <img src="Bilder/brysselkex.jpg" alt="img6">
+                <img src="Bilder/brysselkex.jpg" alt="Runda mördegskakor med rosa sockerkant">
                 <figcaption>
                     Brysselkex
                 </figcaption>
@@ -282,7 +309,7 @@
             <h2><br>Chokladsnittar</h2>
 
             <figure>
-                <img src="Bilder/chokladsnittar.jpg" alt="img7">
+                <img src="Bilder/chokladsnittar.jpg" alt="Mörka, snedskurna chokladsnittar">
                 <figcaption>
                     Chokladsnittar
                 </figcaption>
@@ -310,6 +337,10 @@
                 </ol>
         </article>
      </main>
+
+     <!-- footer sektion: Samlar källhänvisningar till de externa recept som använts på sidan -->
+
+
         <footer>
 
             <h3><br>Referenser</h3>

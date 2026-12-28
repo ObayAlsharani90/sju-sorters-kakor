@@ -6,7 +6,12 @@
 
 
 
-/* 1. SIDANS ALLMÄNNA INSTÄLLNINGAR (body) */
+/* 1. SIDANS ALLMÄNNA INSTÄLLNINGAR (body) 
+Styr grundtypsnitt, färger och sidans totala bredd.
+max-width: 880px och margin: 0 auto centrerar innehållet och förhindrar att textraderna
+blir för långa att läsa på breda skärmar. En varm beige bakgrund (#fdf8f2) och mörkbrun text
+(#3e2723) ger en behaglig kontrast och en varm fikakänsla. */
+
 body {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     line-height: 1.65;
@@ -19,7 +24,10 @@ body {
     padding: 25px 20px;
 }
 
-/* 2. HEADER & INTRODUKTION */
+/* 2. HEADER & INTRODUKTION
+Formger sidhuvudet som ett tydligt vitt kort med rundade hörn, lätt skugga och en brun
+översta kant som ramar in sidans start. 
+*/
 header {
     background-color: #ffffff;
     border-top: 8px solid #8d6e63;
@@ -34,6 +42,8 @@ header figure {
     margin: 20px auto;
 }
 
+
+/* Ser till att header bilden aldrig blir bredare än sin behållare och får en mjuk inramning */
 header img {
     max-width: 100%;
     height: auto;
@@ -41,6 +51,9 @@ header img {
     border: 4px solid #efebe9;
 }
 
+
+/* Vänsterställer introduktionstexten och begränsar radlängden till 72 tecken (72ch)
+för att förbättra läsbarheten. */
 header p {
     text-align: left;
     max-width: 72ch;
@@ -49,6 +62,9 @@ header p {
 }
 
 /* 3. RUBRIKER (h1, h2, h3) */
+
+/*  h1 används enbart en gång i <header> för sidans huvudtitel */
+
 h1 {
     font-family: Georgia, 'Times New Roman', serif;
     font-size: 2.6rem;
@@ -57,6 +73,12 @@ h1 {
     margin-bottom: 15px;
     letter-spacing: 0.5px;
 }
+
+/* h2 används i:
+1- Innehåll rubrik
+2- Kakans rubrik i varje <section>
+
++ En tunn linje under rubriken (border-bottom) skiljer rubriken tydligt från recepttexten. */
 
 h2 {
     font-family: Georgia, 'Times New Roman', serif;
@@ -68,6 +90,15 @@ h2 {
     margin-bottom: 18px;
 }
 
+/*  
+h3 tillämpad i:
+1- Ingredienser rubrik i varje <section>
+2- Gör så här rubrik i varje <section>
+3- Garnering rubrik i varje <section> bara till Finska-Pinnar och Brysselkex
+4- Referenser rubrik i <footer>
+
+*/
+
 h3 {
     font-size: 1.2rem;
     color: #8d6e63;
@@ -77,11 +108,13 @@ h3 {
     margin-bottom: 10px;
 }
 
+/* Döljer <br>-taggar inuti rubriker så att de inte skapar onödigt extra mellanrum i layouten - kolla html kod! */
 h2 br, h3 br {
     display: none;
 }
 
-/* 4. MENY / NAVIGATION (Bildkort med titel under) */
+/* 4. MENY / NAVIGATION (Bildkort med titel under)
+Använder en rödvitrutig duk som bakgrundsbild för att direkt skapa en känsla av svensk fikatradition. */
 nav {
     background-color: #ffffff;
     background-image: url("Bilder/bakgrund-innehalls.jpg");            /* bilden är optimerad <100kb */
@@ -91,6 +124,8 @@ nav {
     box-shadow: 0 6px 10px rgba(62, 39, 35, 0.06);
 }
 
+/* Flexbox (flex-wrap: wrap) gör att menykorten automatiskt bryts på nya rader och
+centreras på både större och mindre skärmar. */
 nav ul {
     list-style-type: none;
     margin: 0;
@@ -101,6 +136,8 @@ nav ul {
     gap: 16px;
 }
 
+/* Gör hela menykortet klickbart (flexbox i kolumnriktning).
+Bredden 165px i kombination med body:s max-width på 880px, gap och padding ger en balanserad 4+3-struktur för de sju kakorna. */
 nav a:link,
 nav a:visited {
     display: flex;
@@ -118,6 +155,7 @@ nav a:visited {
     transition: background-color 0.25s ease, transform 0.15s ease;       /* tid för element transition i navigerings meny */
 }
 
+/* Ser till att alla menybilder får exakt samma kvadratiska proportioner (1/1) utan att förvrängas */
 nav a img {
     width: 100%;
     aspect-ratio: 1 / 1;
@@ -126,18 +164,25 @@ nav a img {
     margin-bottom: 8px;
 }
 
+/* Tydlig visuell återkoppling vid hovring och tangentbordsfokus: kortet blir rött och
+lyfts upp (-3px) så användaren tydligt ser vilket kort som är markerat. */
 nav a:hover,
-nav a:focus {                                                                 /* färg och avstånd till transition S*/
+nav a:focus {                                                                
     background-color: #b71c1c;
     transform: translateY(-3px);
 }
 
+
+/* Återkoppling vid själva klicket: mörkare röd färg och kortet trycks ned igen */
 nav a:active {
     background-color: #7f0000;
     transform: translateY(0);
 }
 
-/* 5. RECEPTKORT (article) */
+
+/* 5. RECEPTKORT (article)
+Varje recept ligger i en vit ruta med rundade hörn och en brun vänsterkant som tydligt avgränsar recepten från varandra.
+overflow: hidden ser till att kortet omsluter den flytande bilden inuti. */
 article {
     background-color: #ffffff;
     padding: 30px 35px;
@@ -153,6 +198,8 @@ figure {
     margin: 0;
 }
 
+/* Placerar receptbilden till höger (float: right) så att text och ingredienslista kan flöda
+naturligt runt bilden, och ramar in den med ljus bakgrund och tunn kantlinje. */
 article figure {
     float: right;
     width: 240px;
@@ -190,7 +237,7 @@ article li {
     margin-bottom: 8px;
 }
 
-/* 8. SIDFOT (footer) */
+/* 8. SIDFOT (footer): Avslutar sidan med en mjukare gråbrun översta kant (#d7ccc8) som antyder sidans slut. */
 footer {
     background-color: #ffffff;
     border-top: 5px solid #d7ccc8;           /* lite mjukare färg  som antyder sidans slut */
@@ -209,11 +256,14 @@ footer ul {
     margin: 10px 0 0 0;
 }
 
+
+/* Visar referenslänkarna bredvid varandra på samma rad */
 footer li {
     display: inline-block;
     margin: 0 12px;
 }
 
+/* Länktillstånd i sidfoten: understrykning för tydlig upptäckbarhet */
 footer a:link {
     color: #8d6e63;
     font-weight: bold;
@@ -225,8 +275,9 @@ footer a:visited {
     color: #5d4037;
 }
 
+/* Tydlig röd markering vid hovring och fokus för konsekvent återkoppling */
 footer a:hover,
-footer a:focus {                               /* röd highlight */
+footer a:focus {                               
     color: #b71c1c;
     background-color: #ffebee;
     padding: 2px 6px;
